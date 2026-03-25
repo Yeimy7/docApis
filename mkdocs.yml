@@ -1,0 +1,11 @@
+site_name: Documentación de APIs Flujo Unificado
+
+theme:
+  name: material
+
+nav:
+  - Inicio: index.md
+  - Flujos:
+      - Monitor de Alarmas: flujos/monitor-alarmas.md
+  - APIs:
+      - Obtener Alarmas: apis/obtener-alarmas.md
